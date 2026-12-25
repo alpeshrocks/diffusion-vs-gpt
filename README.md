@@ -1,4 +1,4 @@
-# diffusion-vs-gpt
+# masked-diffusion-vs-gpt
 
 Trains a masked diffusion language model and a GPT that share one 3.4M-parameter network, tokenizer and training data, then compares how each fills a gap in a story, continues a story and completes a JSON tool call.
 
@@ -41,7 +41,7 @@ make demo           # replays saved samples: docs/demo.txt and docs/animation.ht
 open docs/animation.html
 ```
 
-`make results` retrains and re-evaluates everything. It reads the tokens and tokenizer of the sibling repository `../gpt-from-scratch-toolcalling` (set `DVG_SIBLING` to move it), works in resumable jobs of about six minutes, and skips work that is already done. If a shared job queue is set with `DVG_QUEUE`, each job waits its turn there. Delete `runs/`, `results/raw/` and `results/train/` first to start from zero.
+`make results` retrains and re-evaluates everything. It reads the tokens and tokenizer of the sibling repository `../pytorch-gpt-tool-calling` (set `DVG_SIBLING` to move it), works in resumable jobs of about six minutes, and skips work that is already done. If a shared job queue is set with `DVG_QUEUE`, each job waits its turn there. Delete `runs/`, `results/raw/` and `results/train/` first to start from zero.
 
 ## How it works
 
@@ -98,5 +98,5 @@ For gap filling, the GPT also gets suffix reranking: it makes five guesses and k
 - The masked diffusion work LLaDA builds on: Austin et al., [Structured Denoising Diffusion Models in Discrete State-Spaces](https://arxiv.org/abs/2107.03006) (D3PM), 2021; Lou et al., [Discrete Diffusion Modeling by Estimating the Ratios of the Data Distribution](https://arxiv.org/abs/2310.16834) (SEDD), 2023; Shi et al., [Simplified and Generalized Masked Diffusion for Discrete Data](https://arxiv.org/abs/2406.04329) (MD4), 2024; Sahoo et al., [Simple and Effective Masked Diffusion Language Models](https://arxiv.org/abs/2406.07524) (MDLM), 2024, including the low-discrepancy sampler; Ou et al., [Your Absorbing Discrete Diffusion Secretly Models the Conditional Distributions of Clean Data](https://arxiv.org/abs/2406.03736) (RADD), 2024.
 - Earlier comparisons of the two approaches, which this small study does not claim to extend: Nie et al., [Scaling up Masked Diffusion Models on Text](https://arxiv.org/abs/2410.18514), 2024, who report that a diffusion model needs about 16 times the pre-training time to match a GPT that uses a key-value cache on text generation; Prabhudesai et al., [Diffusion Beats Autoregressive in Data-Constrained Settings](https://arxiv.org/abs/2507.15857), 2025, who find that diffusion pulls ahead when data is repeated for many epochs.
 - Repetition and diversity measures: Welleck et al., 2019 (repeated n-grams) and Li et al., 2016 (distinct n-grams). Smoothing: Kneser and Ney, 1995, as described by Chen and Goodman, 1999.
-- The network, tokenizer (`src/dvg/tokenizer.py`) and synthetic tool-call data (`src/dvg/synth.py`) are copied from my own [gpt-from-scratch-toolcalling](https://github.com/alpeshrocks/gpt-from-scratch-toolcalling) repository (MIT), whose GPT follows the nanoGPT lineage by Andrej Karpathy.
+- The network, tokenizer (`src/dvg/tokenizer.py`) and synthetic tool-call data (`src/dvg/synth.py`) are copied from my own [pytorch-gpt-tool-calling](https://github.com/alpeshrocks/pytorch-gpt-tool-calling) repository (MIT), whose GPT follows the nanoGPT lineage by Andrej Karpathy.
 - Training text: a slice of [TinyStories](https://huggingface.co/datasets/roneneldan/TinyStories) (Eldan and Li, 2023, CDLA-Sharing-1.0), already tokenized by the sibling repository and read in place. It is not copied here; the saved samples in `results/raw/samples/` contain short excerpts of held-out stories as prompts.

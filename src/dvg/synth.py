@@ -1,6 +1,6 @@
 """The sibling repository's synthetic tool-call data, unchanged.
 
-Copied from `gpt-from-scratch-toolcalling` (`toolcall/synth.py`, same author,
+Copied from `pytorch-gpt-tool-calling` (`toolcall/synth.py`, same author,
 MIT). Twelve tools, a few phrasings each, argument values from small closed
 pools. Only the data models are re-declared here as plain dataclasses, so this
 repository does not need Pydantic.

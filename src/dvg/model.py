@@ -1,7 +1,7 @@
 """One transformer for both models.
 
 The block structure, RMSNorm, rotary embeddings, weight tying and initialisation
-are copied from the owner's `gpt-from-scratch-toolcalling` repository so that the
+are copied from the owner's `pytorch-gpt-tool-calling` repository so that the
 GPT here is the same network as the one trained there. Two switches turn it into
 the diffusion model and nothing else changes:
 

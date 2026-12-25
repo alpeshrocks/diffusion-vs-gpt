@@ -13,7 +13,7 @@ from pathlib import Path
 import torch
 from torch import Tensor
 
-SIBLING = Path(__file__).resolve().parents[3] / "gpt-from-scratch-toolcalling"
+SIBLING = Path(__file__).resolve().parents[3] / "pytorch-gpt-tool-calling"
 
 # The first 20,000 validation tokens are the development region: sampler
 # settings were checked there. Every reported number uses windows after it.
