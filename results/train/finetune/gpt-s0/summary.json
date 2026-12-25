@@ -1,0 +1,32 @@
+{
+  "settings": {
+    "kind": "gpt",
+    "seed": 0,
+    "steps": 250,
+    "batch_size": 16,
+    "block_size": 256,
+    "learning_rate": 0.001,
+    "min_lr_ratio": 0.1,
+    "warmup_steps": 20,
+    "weight_decay": 0.1,
+    "grad_clip": 1.0,
+    "log_interval": 20,
+    "eval_interval": 125,
+    "eval_batches": 8,
+    "checkpoint_interval": 50,
+    "device": "mps",
+    "model_overrides": [
+      [
+        "vocab_size",
+        4096
+      ]
+    ]
+  },
+  "parameters": 3443136,
+  "steps": 250,
+  "tokens_seen": 1024000,
+  "final_val_loss": 0.5830697417259216,
+  "val_loss_kind": "exact NLL",
+  "train_seconds_on_shared_machine": 52.0,
+  "load_average_1m_at_end": 5.0
+}

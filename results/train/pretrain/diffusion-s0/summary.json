@@ -1,0 +1,32 @@
+{
+  "settings": {
+    "kind": "diffusion",
+    "seed": 0,
+    "steps": 800,
+    "batch_size": 16,
+    "block_size": 256,
+    "learning_rate": 0.002,
+    "min_lr_ratio": 0.1,
+    "warmup_steps": 50,
+    "weight_decay": 0.1,
+    "grad_clip": 1.0,
+    "log_interval": 20,
+    "eval_interval": 200,
+    "eval_batches": 8,
+    "checkpoint_interval": 100,
+    "device": "mps",
+    "model_overrides": [
+      [
+        "vocab_size",
+        4096
+      ]
+    ]
+  },
+  "parameters": 3443328,
+  "steps": 800,
+  "tokens_seen": 3276800,
+  "final_val_loss": 5.688107907772064,
+  "val_loss_kind": "one-sample diffusion bound",
+  "train_seconds_on_shared_machine": 131.1,
+  "load_average_1m_at_end": 3.8
+}

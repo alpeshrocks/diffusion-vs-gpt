@@ -1,0 +1,200 @@
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 0, "tool": "convert_currency", "gold": "1034", "prediction": "\":555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 1, "tool": "set_thermostat", "gold": "garage", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 2, "tool": "toggle_light", "gold": "garage", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 3, "tool": "set_thermostat", "gold": "hallway", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 4, "tool": "toggle_light", "gold": "kitchen", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 5, "tool": "convert_currency", "gold": "3719", "prediction": "\":555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 6, "tool": "translate", "gold": "good morning", "prediction": "\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 7, "tool": "search_flights", "gold": "Prague", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 8, "tool": "toggle_light", "gold": "hallway", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 9, "tool": "get_weather", "gold": "Paris", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 10, "tool": "set_timer", "gold": "41", "prediction": "55", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 11, "tool": "get_weather", "gold": "Paris", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 12, "tool": "search_flights", "gold": "Geneva", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 13, "tool": "add_todo", "gold": "water the plants", "prediction": "\":\"\":\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 14, "tool": "list_files", "gold": "notes", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 15, "tool": "calculate", "gold": "960", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 16, "tool": "get_weather", "gold": "Rome", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 17, "tool": "toggle_light", "gold": "garage", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 18, "tool": "set_thermostat", "gold": "office", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 19, "tool": "translate", "gold": "good night", "prediction": "\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 20, "tool": "play_music", "gold": "techno", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 21, "tool": "add_todo", "gold": "buy milk", "prediction": "\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 22, "tool": "get_weather", "gold": "Delhi", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 23, "tool": "get_weather", "gold": "Denver", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 24, "tool": "calculate", "gold": "256", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 25, "tool": "add_todo", "gold": "fix the bike", "prediction": "\":\"\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 26, "tool": "translate", "gold": "where is the station", "prediction": "\":\"\":\"\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 27, "tool": "get_weather", "gold": "Lisbon", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 28, "tool": "play_music", "gold": "reggae", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 29, "tool": "convert_currency", "gold": "5240", "prediction": "\":555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 30, "tool": "translate", "gold": "I am lost", "prediction": "\":\"\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 31, "tool": "toggle_light", "gold": "office", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 32, "tool": "play_music", "gold": "blues", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 33, "tool": "play_music", "gold": "pop", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 34, "tool": "convert_currency", "gold": "1463", "prediction": "\":555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 35, "tool": "toggle_light", "gold": "bedroom", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 36, "tool": "search_flights", "gold": "Santiago", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 37, "tool": "play_music", "gold": "reggae", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 38, "tool": "add_todo", "gold": "book a dentist visit", "prediction": "\":\"\":\"\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 39, "tool": "set_timer", "gold": "161", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 40, "tool": "set_thermostat", "gold": "kitchen", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 41, "tool": "get_weather", "gold": "Hanoi", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 42, "tool": "translate", "gold": "good night", "prediction": "\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 43, "tool": "get_weather", "gold": "Toronto", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 44, "tool": "play_music", "gold": "rock", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 45, "tool": "set_thermostat", "gold": "office", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 46, "tool": "get_weather", "gold": "Toronto", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 47, "tool": "toggle_light", "gold": "bathroom", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 48, "tool": "translate", "gold": "happy birthday", "prediction": "\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 49, "tool": "get_weather", "gold": "Bangkok", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 50, "tool": "convert_currency", "gold": "1525", "prediction": "\":555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 51, "tool": "set_thermostat", "gold": "office", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 52, "tool": "search_flights", "gold": "Rome", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 53, "tool": "calculate", "gold": "317", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 54, "tool": "search_flights", "gold": "Vienna", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 55, "tool": "search_flights", "gold": "London", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 56, "tool": "calculate", "gold": "386", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 57, "tool": "calculate", "gold": "910", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 58, "tool": "get_weather", "gold": "Lisbon", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 59, "tool": "get_weather", "gold": "Bangkok", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 60, "tool": "calculate", "gold": "133", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 61, "tool": "translate", "gold": "see you soon", "prediction": "\":\"\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 62, "tool": "list_files", "gold": "data", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 63, "tool": "get_weather", "gold": "Vienna", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 64, "tool": "search_flights", "gold": "Santiago", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 65, "tool": "set_thermostat", "gold": "hallway", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 66, "tool": "play_music", "gold": "rock", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 67, "tool": "play_music", "gold": "jazz", "prediction": "\":", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 68, "tool": "translate", "gold": "good night", "prediction": "\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 69, "tool": "set_thermostat", "gold": "hallway", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 70, "tool": "calculate", "gold": "348", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 71, "tool": "set_timer", "gold": "106", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 72, "tool": "search_flights", "gold": "Tokyo", "prediction": "\":\"\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 73, "tool": "calculate", "gold": "826", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 74, "tool": "play_music", "gold": "classical", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 75, "tool": "translate", "gold": "nice to meet you", "prediction": "\":\"\":\"\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 76, "tool": "list_files", "gold": "scripts", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 77, "tool": "set_thermostat", "gold": "hallway", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 78, "tool": "convert_currency", "gold": "158", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 79, "tool": "convert_currency", "gold": "2452", "prediction": "\":155", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 80, "tool": "play_music", "gold": "rock", "prediction": "\":", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 81, "tool": "toggle_light", "gold": "kitchen", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 82, "tool": "add_todo", "gold": "write the report", "prediction": "\":\"\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 83, "tool": "list_files", "gold": "tests", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 84, "tool": "add_todo", "gold": "book a dentist visit", "prediction": "\":\"\":\"\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 85, "tool": "translate", "gold": "I am lost", "prediction": "\":\"\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 86, "tool": "play_music", "gold": "reggae", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 87, "tool": "play_music", "gold": "pop", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 88, "tool": "convert_currency", "gold": "4202", "prediction": "\":155", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 89, "tool": "get_weather", "gold": "Hanoi", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 90, "tool": "play_music", "gold": "pop", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 91, "tool": "set_timer", "gold": "82", "prediction": "51", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 92, "tool": "play_music", "gold": "classical", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 93, "tool": "add_todo", "gold": "call the plumber", "prediction": "\":\"\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 94, "tool": "set_thermostat", "gold": "kitchen", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 95, "tool": "add_todo", "gold": "renew the pass", "prediction": "\":\"\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 96, "tool": "set_thermostat", "gold": "hallway", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 97, "tool": "convert_currency", "gold": "3544", "prediction": "\":555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 98, "tool": "translate", "gold": "how are you", "prediction": "\":\"\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 99, "tool": "translate", "gold": "happy birthday", "prediction": "\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 100, "tool": "play_music", "gold": "classical", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 101, "tool": "search_flights", "gold": "Delhi", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 102, "tool": "get_weather", "gold": "Oslo", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 103, "tool": "get_weather", "gold": "Lisbon", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 104, "tool": "search_flights", "gold": "Zurich", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 105, "tool": "set_thermostat", "gold": "bathroom", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 106, "tool": "add_todo", "gold": "renew the pass", "prediction": "\":\"\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 107, "tool": "add_todo", "gold": "send the parcel", "prediction": "\":\"\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 108, "tool": "calculate", "gold": "152", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 109, "tool": "search_flights", "gold": "Lima", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 110, "tool": "calculate", "gold": "297", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 111, "tool": "toggle_light", "gold": "kitchen", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 112, "tool": "translate", "gold": "good morning", "prediction": "\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 113, "tool": "search_flights", "gold": "London", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 114, "tool": "calculate", "gold": "685", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 115, "tool": "search_flights", "gold": "Dublin", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 116, "tool": "translate", "gold": "thank you", "prediction": "\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 117, "tool": "play_music", "gold": "jazz", "prediction": "\":", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 118, "tool": "translate", "gold": "the bill please", "prediction": "\":\"\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 119, "tool": "play_music", "gold": "jazz", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 120, "tool": "set_thermostat", "gold": "bedroom", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 121, "tool": "translate", "gold": "thank you", "prediction": "\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 122, "tool": "set_timer", "gold": "123", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 123, "tool": "convert_currency", "gold": "7246", "prediction": "\":555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 124, "tool": "get_weather", "gold": "Oslo", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 125, "tool": "calculate", "gold": "800", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 126, "tool": "calculate", "gold": "168", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 127, "tool": "set_thermostat", "gold": "bedroom", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 128, "tool": "set_timer", "gold": "153", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 129, "tool": "play_music", "gold": "reggae", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 130, "tool": "translate", "gold": "happy birthday", "prediction": "\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 131, "tool": "convert_currency", "gold": "8593", "prediction": "\":555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 132, "tool": "search_flights", "gold": "Athens", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 133, "tool": "get_weather", "gold": "Zurich", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 134, "tool": "set_timer", "gold": "31", "prediction": "55", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 135, "tool": "toggle_light", "gold": "bathroom", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 136, "tool": "set_timer", "gold": "105", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 137, "tool": "play_music", "gold": "folk", "prediction": "\":", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 138, "tool": "set_thermostat", "gold": "bedroom", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 139, "tool": "get_weather", "gold": "Nairobi", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 140, "tool": "get_weather", "gold": "Nairobi", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 141, "tool": "convert_currency", "gold": "1535", "prediction": "\":555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 142, "tool": "calculate", "gold": "812", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 143, "tool": "calculate", "gold": "888", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 144, "tool": "set_thermostat", "gold": "office", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 145, "tool": "convert_currency", "gold": "2640", "prediction": "\":555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 146, "tool": "add_todo", "gold": "pay the rent", "prediction": "\":\"\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 147, "tool": "get_weather", "gold": "Denver", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 148, "tool": "get_weather", "gold": "Madrid", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 149, "tool": "add_todo", "gold": "water the plants", "prediction": "\":\"\",\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 150, "tool": "calculate", "gold": "524", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 151, "tool": "search_flights", "gold": "Oslo", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 152, "tool": "search_flights", "gold": "Athens", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 153, "tool": "play_music", "gold": "folk", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 154, "tool": "translate", "gold": "good night", "prediction": "\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 155, "tool": "search_flights", "gold": "Berlin", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 156, "tool": "play_music", "gold": "folk", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 157, "tool": "set_thermostat", "gold": "hallway", "prediction": "\":", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 158, "tool": "convert_currency", "gold": "739", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 159, "tool": "translate", "gold": "good night", "prediction": "\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 160, "tool": "convert_currency", "gold": "8688", "prediction": "\":555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 161, "tool": "convert_currency", "gold": "106", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 162, "tool": "search_flights", "gold": "Tokyo", "prediction": "\":\"\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 163, "tool": "calculate", "gold": "534", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 164, "tool": "add_todo", "gold": "buy milk", "prediction": "\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 165, "tool": "play_music", "gold": "folk", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 166, "tool": "convert_currency", "gold": "3171", "prediction": "\":555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 167, "tool": "play_music", "gold": "folk", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 168, "tool": "play_music", "gold": "folk", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 169, "tool": "set_thermostat", "gold": "hallway", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 170, "tool": "get_weather", "gold": "Dublin", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 171, "tool": "convert_currency", "gold": "6369", "prediction": "\":555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 172, "tool": "convert_currency", "gold": "7160", "prediction": "\":555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 173, "tool": "convert_currency", "gold": "7243", "prediction": "\":155", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 174, "tool": "toggle_light", "gold": "bedroom", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 175, "tool": "set_thermostat", "gold": "bedroom", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 176, "tool": "search_flights", "gold": "Geneva", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 177, "tool": "play_music", "gold": "folk", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 178, "tool": "search_flights", "gold": "Delhi", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 179, "tool": "add_todo", "gold": "water the plants", "prediction": "\":\"\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 180, "tool": "convert_currency", "gold": "406", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 181, "tool": "toggle_light", "gold": "garage", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 182, "tool": "set_timer", "gold": "152", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 183, "tool": "translate", "gold": "good night", "prediction": "\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 184, "tool": "calculate", "gold": "302", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 185, "tool": "set_timer", "gold": "127", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 186, "tool": "convert_currency", "gold": "623", "prediction": "555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 187, "tool": "translate", "gold": "good morning", "prediction": "\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 188, "tool": "set_thermostat", "gold": "bedroom", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 189, "tool": "convert_currency", "gold": "9466", "prediction": "\":555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 190, "tool": "set_timer", "gold": "55", "prediction": "55", "correct": true, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 191, "tool": "get_weather", "gold": "Tokyo", "prediction": "\":\"\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 192, "tool": "toggle_light", "gold": "hallway", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 193, "tool": "play_music", "gold": "classical", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 194, "tool": "search_flights", "gold": "Berlin", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 195, "tool": "search_flights", "gold": "London", "prediction": "\":\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 196, "tool": "convert_currency", "gold": "5820", "prediction": "\":555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 197, "tool": "toggle_light", "gold": "office", "prediction": "\",\"", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 198, "tool": "convert_currency", "gold": "9064", "prediction": "\":555", "correct": false, "passes": 4}
+{"task": "toolcall", "kind": "diffusion", "seed": 1, "config": "value_gap/confidence", "item": 199, "tool": "search_flights", "gold": "Rome", "prediction": "\":\"", "correct": false, "passes": 4}

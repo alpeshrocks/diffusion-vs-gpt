@@ -1,0 +1,200 @@
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 0, "tool": "convert_currency", "gold": "1034", "prediction": "1226", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 1, "tool": "set_thermostat", "gold": "garage", "prediction": "bathroom", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 2, "tool": "toggle_light", "gold": "garage", "prediction": "garage", "correct": true, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 3, "tool": "set_thermostat", "gold": "hallway", "prediction": "bathroom", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 4, "tool": "toggle_light", "gold": "kitchen", "prediction": "office", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 5, "tool": "convert_currency", "gold": "3719", "prediction": "3216", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 6, "tool": "translate", "gold": "good morning", "prediction": "good morning", "correct": true, "candidates": 2}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 7, "tool": "search_flights", "gold": "Prague", "prediction": "Oslo", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 8, "tool": "toggle_light", "gold": "hallway", "prediction": "garage", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 9, "tool": "get_weather", "gold": "Paris", "prediction": "Geneva", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 10, "tool": "set_timer", "gold": "41", "prediction": "51", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 11, "tool": "get_weather", "gold": "Paris", "prediction": "Geneva", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 12, "tool": "search_flights", "gold": "Geneva", "prediction": "Seoul", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 13, "tool": "add_todo", "gold": "water the plants", "prediction": "water the plants", "correct": true, "candidates": 1}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 14, "tool": "list_files", "gold": "notes", "prediction": "docs", "correct": false, "candidates": 2}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 15, "tool": "calculate", "gold": "960", "prediction": "730", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 16, "tool": "get_weather", "gold": "Rome", "prediction": "Geneva", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 17, "tool": "toggle_light", "gold": "garage", "prediction": "office", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 18, "tool": "set_thermostat", "gold": "office", "prediction": "bathroom", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 19, "tool": "translate", "gold": "good night", "prediction": "good morning", "correct": false, "candidates": 2}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 20, "tool": "play_music", "gold": "techno", "prediction": "folk", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 21, "tool": "add_todo", "gold": "buy milk", "prediction": "buy milk", "correct": true, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 22, "tool": "get_weather", "gold": "Delhi", "prediction": "Geneva", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 23, "tool": "get_weather", "gold": "Denver", "prediction": "Geneva", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 24, "tool": "calculate", "gold": "256", "prediction": "276", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 25, "tool": "add_todo", "gold": "fix the bike", "prediction": "fix the bike", "correct": true, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 26, "tool": "translate", "gold": "where is the station", "prediction": "where is the station", "correct": true, "candidates": 2}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 27, "tool": "get_weather", "gold": "Lisbon", "prediction": "Geneva", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 28, "tool": "play_music", "gold": "reggae", "prediction": "blues", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 29, "tool": "convert_currency", "gold": "5240", "prediction": "4270", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 30, "tool": "translate", "gold": "I am lost", "prediction": "I am lost", "correct": true, "candidates": 1}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 31, "tool": "toggle_light", "gold": "office", "prediction": "garage", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 32, "tool": "play_music", "gold": "blues", "prediction": "folk", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 33, "tool": "play_music", "gold": "pop", "prediction": "pop", "correct": true, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 34, "tool": "convert_currency", "gold": "1463", "prediction": "1761", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 35, "tool": "toggle_light", "gold": "bedroom", "prediction": "office", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 36, "tool": "search_flights", "gold": "Santiago", "prediction": "Oslo", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 37, "tool": "play_music", "gold": "reggae", "prediction": "folk", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 38, "tool": "add_todo", "gold": "book a dentist visit", "prediction": "book a dentist visit", "correct": true, "candidates": 2}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 39, "tool": "set_timer", "gold": "161", "prediction": "121", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 40, "tool": "set_thermostat", "gold": "kitchen", "prediction": "bathroom", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 41, "tool": "get_weather", "gold": "Hanoi", "prediction": "Geneva", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 42, "tool": "translate", "gold": "good night", "prediction": "good morning", "correct": false, "candidates": 2}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 43, "tool": "get_weather", "gold": "Toronto", "prediction": "Geneva", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 44, "tool": "play_music", "gold": "rock", "prediction": "folk", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 45, "tool": "set_thermostat", "gold": "office", "prediction": "bathroom", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 46, "tool": "get_weather", "gold": "Toronto", "prediction": "Geneva", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 47, "tool": "toggle_light", "gold": "bathroom", "prediction": "garage", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 48, "tool": "translate", "gold": "happy birthday", "prediction": "happy birthday", "correct": true, "candidates": 1}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 49, "tool": "get_weather", "gold": "Bangkok", "prediction": "Geneva", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 50, "tool": "convert_currency", "gold": "1525", "prediction": "1266", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 51, "tool": "set_thermostat", "gold": "office", "prediction": "bathroom", "correct": false, "candidates": 2}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 52, "tool": "search_flights", "gold": "Rome", "prediction": "Delhi", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 53, "tool": "calculate", "gold": "317", "prediction": "231", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 54, "tool": "search_flights", "gold": "Vienna", "prediction": "Toronto", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 55, "tool": "search_flights", "gold": "London", "prediction": "Toronto", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 56, "tool": "calculate", "gold": "386", "prediction": "377", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 57, "tool": "calculate", "gold": "910", "prediction": "72", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 58, "tool": "get_weather", "gold": "Lisbon", "prediction": "Geneva", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 59, "tool": "get_weather", "gold": "Bangkok", "prediction": "Geneva", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 60, "tool": "calculate", "gold": "133", "prediction": "122", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 61, "tool": "translate", "gold": "see you soon", "prediction": "see you soon", "correct": true, "candidates": 2}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 62, "tool": "list_files", "gold": "data", "prediction": "docs", "correct": false, "candidates": 2}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 63, "tool": "get_weather", "gold": "Vienna", "prediction": "Geneva", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 64, "tool": "search_flights", "gold": "Santiago", "prediction": "Toronto", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 65, "tool": "set_thermostat", "gold": "hallway", "prediction": "bathroom", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 66, "tool": "play_music", "gold": "rock", "prediction": "folk", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 67, "tool": "play_music", "gold": "jazz", "prediction": "folk", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 68, "tool": "translate", "gold": "good night", "prediction": "good morning", "correct": false, "candidates": 2}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 69, "tool": "set_thermostat", "gold": "hallway", "prediction": "bathroom", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 70, "tool": "calculate", "gold": "348", "prediction": "377", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 71, "tool": "set_timer", "gold": "106", "prediction": "116", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 72, "tool": "search_flights", "gold": "Tokyo", "prediction": "Tokyo", "correct": true, "candidates": 1}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 73, "tool": "calculate", "gold": "826", "prediction": "527", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 74, "tool": "play_music", "gold": "classical", "prediction": "folk", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 75, "tool": "translate", "gold": "nice to meet you", "prediction": "nice to meet you", "correct": true, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 76, "tool": "list_files", "gold": "scripts", "prediction": "docs", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 77, "tool": "set_thermostat", "gold": "hallway", "prediction": "bathroom", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 78, "tool": "convert_currency", "gold": "158", "prediction": "177", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 79, "tool": "convert_currency", "gold": "2452", "prediction": "2792", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 80, "tool": "play_music", "gold": "rock", "prediction": "folk", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 81, "tool": "toggle_light", "gold": "kitchen", "prediction": "garage", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 82, "tool": "add_todo", "gold": "write the report", "prediction": "call the plumber", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 83, "tool": "list_files", "gold": "tests", "prediction": "docs", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 84, "tool": "add_todo", "gold": "book a dentist visit", "prediction": "book a dentist visit", "correct": true, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 85, "tool": "translate", "gold": "I am lost", "prediction": "I am lost", "correct": true, "candidates": 2}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 86, "tool": "play_music", "gold": "reggae", "prediction": "folk", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 87, "tool": "play_music", "gold": "pop", "prediction": "pop", "correct": true, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 88, "tool": "convert_currency", "gold": "4202", "prediction": "6221", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 89, "tool": "get_weather", "gold": "Hanoi", "prediction": "Geneva", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 90, "tool": "play_music", "gold": "pop", "prediction": "pop", "correct": true, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 91, "tool": "set_timer", "gold": "82", "prediction": "52", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 92, "tool": "play_music", "gold": "classical", "prediction": "folk", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 93, "tool": "add_todo", "gold": "call the plumber", "prediction": "call the plumber", "correct": true, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 94, "tool": "set_thermostat", "gold": "kitchen", "prediction": "bathroom", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 95, "tool": "add_todo", "gold": "renew the pass", "prediction": "renew the pass", "correct": true, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 96, "tool": "set_thermostat", "gold": "hallway", "prediction": "bathroom", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 97, "tool": "convert_currency", "gold": "3544", "prediction": "3766", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 98, "tool": "translate", "gold": "how are you", "prediction": "how are you", "correct": true, "candidates": 2}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 99, "tool": "translate", "gold": "happy birthday", "prediction": "happy birthday", "correct": true, "candidates": 1}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 100, "tool": "play_music", "gold": "classical", "prediction": "blues", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 101, "tool": "search_flights", "gold": "Delhi", "prediction": "Oslo", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 102, "tool": "get_weather", "gold": "Oslo", "prediction": "Geneva", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 103, "tool": "get_weather", "gold": "Lisbon", "prediction": "Geneva", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 104, "tool": "search_flights", "gold": "Zurich", "prediction": "Oslo", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 105, "tool": "set_thermostat", "gold": "bathroom", "prediction": "bathroom", "correct": true, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 106, "tool": "add_todo", "gold": "renew the pass", "prediction": "renew the pass", "correct": true, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 107, "tool": "add_todo", "gold": "send the parcel", "prediction": "write the report", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 108, "tool": "calculate", "gold": "152", "prediction": "161", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 109, "tool": "search_flights", "gold": "Lima", "prediction": "Oslo", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 110, "tool": "calculate", "gold": "297", "prediction": "277", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 111, "tool": "toggle_light", "gold": "kitchen", "prediction": "hallway", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 112, "tool": "translate", "gold": "good morning", "prediction": "good morning", "correct": true, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 113, "tool": "search_flights", "gold": "London", "prediction": "Toronto", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 114, "tool": "calculate", "gold": "685", "prediction": "797", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 115, "tool": "search_flights", "gold": "Dublin", "prediction": "Oslo", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 116, "tool": "translate", "gold": "thank you", "prediction": "thank you", "correct": true, "candidates": 1}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 117, "tool": "play_music", "gold": "jazz", "prediction": "blues", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 118, "tool": "translate", "gold": "the bill please", "prediction": "the bill please", "correct": true, "candidates": 1}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 119, "tool": "play_music", "gold": "jazz", "prediction": "blues", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 120, "tool": "set_thermostat", "gold": "bedroom", "prediction": "bathroom", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 121, "tool": "translate", "gold": "thank you", "prediction": "thank you", "correct": true, "candidates": 2}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 122, "tool": "set_timer", "gold": "123", "prediction": "121", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 123, "tool": "convert_currency", "gold": "7246", "prediction": "9276", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 124, "tool": "get_weather", "gold": "Oslo", "prediction": "Chicago", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 125, "tool": "calculate", "gold": "800", "prediction": "80", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 126, "tool": "calculate", "gold": "168", "prediction": "177", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 127, "tool": "set_thermostat", "gold": "bedroom", "prediction": "bathroom", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 128, "tool": "set_timer", "gold": "153", "prediction": "161", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 129, "tool": "play_music", "gold": "reggae", "prediction": "folk", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 130, "tool": "translate", "gold": "happy birthday", "prediction": "happy birthday", "correct": true, "candidates": 2}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 131, "tool": "convert_currency", "gold": "8593", "prediction": "4642", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 132, "tool": "search_flights", "gold": "Athens", "prediction": "Toronto", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 133, "tool": "get_weather", "gold": "Zurich", "prediction": "Geneva", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 134, "tool": "set_timer", "gold": "31", "prediction": "21", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 135, "tool": "toggle_light", "gold": "bathroom", "prediction": "office", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 136, "tool": "set_timer", "gold": "105", "prediction": "106", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 137, "tool": "play_music", "gold": "folk", "prediction": "blues", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 138, "tool": "set_thermostat", "gold": "bedroom", "prediction": "bathroom", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 139, "tool": "get_weather", "gold": "Nairobi", "prediction": "Geneva", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 140, "tool": "get_weather", "gold": "Nairobi", "prediction": "Geneva", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 141, "tool": "convert_currency", "gold": "1535", "prediction": "1737", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 142, "tool": "calculate", "gold": "812", "prediction": "612", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 143, "tool": "calculate", "gold": "888", "prediction": "897", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 144, "tool": "set_thermostat", "gold": "office", "prediction": "bathroom", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 145, "tool": "convert_currency", "gold": "2640", "prediction": "287", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 146, "tool": "add_todo", "gold": "pay the rent", "prediction": "write the report", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 147, "tool": "get_weather", "gold": "Denver", "prediction": "Geneva", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 148, "tool": "get_weather", "gold": "Madrid", "prediction": "Geneva", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 149, "tool": "add_todo", "gold": "water the plants", "prediction": "water the plants", "correct": true, "candidates": 2}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 150, "tool": "calculate", "gold": "524", "prediction": "527", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 151, "tool": "search_flights", "gold": "Oslo", "prediction": "Oslo", "correct": true, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 152, "tool": "search_flights", "gold": "Athens", "prediction": "Oslo", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 153, "tool": "play_music", "gold": "folk", "prediction": "blues", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 154, "tool": "translate", "gold": "good night", "prediction": "good morning", "correct": false, "candidates": 1}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 155, "tool": "search_flights", "gold": "Berlin", "prediction": "Toronto", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 156, "tool": "play_music", "gold": "folk", "prediction": "folk", "correct": true, "candidates": 2}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 157, "tool": "set_thermostat", "gold": "hallway", "prediction": "bathroom", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 158, "tool": "convert_currency", "gold": "739", "prediction": "827", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 159, "tool": "translate", "gold": "good night", "prediction": "good morning", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 160, "tool": "convert_currency", "gold": "8688", "prediction": "8988", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 161, "tool": "convert_currency", "gold": "106", "prediction": "106", "correct": true, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 162, "tool": "search_flights", "gold": "Tokyo", "prediction": "Tokyo", "correct": true, "candidates": 1}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 163, "tool": "calculate", "gold": "534", "prediction": "527", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 164, "tool": "add_todo", "gold": "buy milk", "prediction": "buy milk", "correct": true, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 165, "tool": "play_music", "gold": "folk", "prediction": "blues", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 166, "tool": "convert_currency", "gold": "3171", "prediction": "3161", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 167, "tool": "play_music", "gold": "folk", "prediction": "folk", "correct": true, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 168, "tool": "play_music", "gold": "folk", "prediction": "folk", "correct": true, "candidates": 2}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 169, "tool": "set_thermostat", "gold": "hallway", "prediction": "bathroom", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 170, "tool": "get_weather", "gold": "Dublin", "prediction": "Geneva", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 171, "tool": "convert_currency", "gold": "6369", "prediction": "9376", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 172, "tool": "convert_currency", "gold": "7160", "prediction": "6210", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 173, "tool": "convert_currency", "gold": "7243", "prediction": "9272", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 174, "tool": "toggle_light", "gold": "bedroom", "prediction": "garage", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 175, "tool": "set_thermostat", "gold": "bedroom", "prediction": "bathroom", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 176, "tool": "search_flights", "gold": "Geneva", "prediction": "Oslo", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 177, "tool": "play_music", "gold": "folk", "prediction": "folk", "correct": true, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 178, "tool": "search_flights", "gold": "Delhi", "prediction": "Oslo", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 179, "tool": "add_todo", "gold": "water the plants", "prediction": "water the plants", "correct": true, "candidates": 1}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 180, "tool": "convert_currency", "gold": "406", "prediction": "806", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 181, "tool": "toggle_light", "gold": "garage", "prediction": "garage", "correct": true, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 182, "tool": "set_timer", "gold": "152", "prediction": "161", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 183, "tool": "translate", "gold": "good night", "prediction": "good morning", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 184, "tool": "calculate", "gold": "302", "prediction": "300", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 185, "tool": "set_timer", "gold": "127", "prediction": "127", "correct": true, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 186, "tool": "convert_currency", "gold": "623", "prediction": "622", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 187, "tool": "translate", "gold": "good morning", "prediction": "good morning", "correct": true, "candidates": 2}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 188, "tool": "set_thermostat", "gold": "bedroom", "prediction": "bathroom", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 189, "tool": "convert_currency", "gold": "9466", "prediction": "9976", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 190, "tool": "set_timer", "gold": "55", "prediction": "55", "correct": true, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 191, "tool": "get_weather", "gold": "Tokyo", "prediction": "Geneva", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 192, "tool": "toggle_light", "gold": "hallway", "prediction": "office", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 193, "tool": "play_music", "gold": "classical", "prediction": "folk", "correct": false, "candidates": 4}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 194, "tool": "search_flights", "gold": "Berlin", "prediction": "Oslo", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 195, "tool": "search_flights", "gold": "London", "prediction": "Oslo", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 196, "tool": "convert_currency", "gold": "5820", "prediction": "9210", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 197, "tool": "toggle_light", "gold": "office", "prediction": "garage", "correct": false, "candidates": 3}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 198, "tool": "convert_currency", "gold": "9064", "prediction": "4277", "correct": false, "candidates": 5}
+{"task": "toolcall", "kind": "gpt", "seed": 2, "config": "value_gap/suffix-rerank", "item": 199, "tool": "search_flights", "gold": "Rome", "prediction": "Toronto", "correct": false, "candidates": 4}

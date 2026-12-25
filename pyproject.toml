@@ -1,0 +1,58 @@
+[project]
+name = "diffusion-vs-gpt"
+version = "0.1.0"
+description = "A fair small-scale comparison of a masked diffusion language model and a GPT with the same size, tokenizer and data."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { text = "MIT" }
+authors = [{ name = "Alpesh Shinde" }]
+dependencies = [
+    "torch>=2.5",
+    "numpy>=2.0",
+]
+
+[project.scripts]
+dvg = "dvg.cli:main"
+
+[dependency-groups]
+dev = ["mypy>=1.13", "pytest>=8.3", "ruff>=0.8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/dvg"]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B", "C4", "SIM", "RUF", "PT", "T20"]
+ignore = ["N812", "N806"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/dvg/cli.py" = ["T20"]
+"src/dvg/demo.py" = ["T20"]
+"tests/*" = ["PT018", "E501"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["src"]
+warn_unused_ignores = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+markers = ["data: needs the sibling repository's cached tokens"]

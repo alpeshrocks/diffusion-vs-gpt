@@ -1,0 +1,42 @@
+{
+  "perfect_model": 0.8502993454155389,
+  "context_free_model": 4.0943445622221,
+  "rows": [
+    {
+      "variant": "gpt",
+      "seed": 1,
+      "steps": 300,
+      "nats_per_token": 0.9170778393745422
+    },
+    {
+      "variant": "diffusion-weighted",
+      "seed": 1,
+      "steps": 300,
+      "nats_per_token": 3.257197380065918
+    },
+    {
+      "variant": "diffusion-unweighted",
+      "seed": 1,
+      "steps": 300,
+      "nats_per_token": 3.499098062515259
+    },
+    {
+      "variant": "gpt",
+      "seed": 1,
+      "steps": 1200,
+      "nats_per_token": 1.4338245391845703
+    },
+    {
+      "variant": "diffusion-weighted",
+      "seed": 1,
+      "steps": 1200,
+      "nats_per_token": 1.483749508857727
+    },
+    {
+      "variant": "diffusion-unweighted",
+      "seed": 1,
+      "steps": 1200,
+      "nats_per_token": 1.3942819833755493
+    }
+  ]
+}

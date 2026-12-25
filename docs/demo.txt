@@ -1,0 +1,71 @@
+diffusion-vs-gpt demo: real samples saved by the evaluation (seed 0 models).
+Masked positions are shown as _. Each line is the text after that many network passes.
+
+== Continuing a story, held-out window 0 ==
+-- Diffusion (most confident first, 64 passes) --
+[  0 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on________________________________________________________________________________________________________________________________
+[  8 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on.________________.______________________________._____._____._.____._._____.____________.______.____.____.____.__________._____.
+[ 16 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on.__.____.__._____.__ and__________.__________._ and___._.___.___._._.____._._____.__._____._._.__.___._.__.____.____._._.______._____.
+[ 32 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on.__.__._.__._ and_ and_. She_ and_.__ and_ the_._._.__ to_ and He__._ and_ and_._._ a_. said._._._._. She_._._._ the_._ said. a_. the_._._. She_._ the_._.__._,__.__._._._._.__._._ and_._.
+[ 48 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on. He_. They time._. She play. said and_ and said. She_ and_.   said and saw the_. said. saw.  _ to_ and He   said. said and said and_. said._ a_. said. said._._._. She said. saw. time. It the_. She said. a_. the_._._. She_._ the_._.   play. One, a_. He_._._._._. She_._._ and said. said.
+[ 64 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on. He time. They time. said. She play. said and see and said. She time and said.   said and saw the play. said. saw.   saw to said and He   said. said and said and One. said. time a wanted. said. said. time. said. went. She said. saw. time. It the go. She said. a She. the playing. play. said. She that. Lily the He. It.   play. One, a said. HeSo. saw. play. One. these. She Lily. asked. said and said. said.
+
+-- GPT (left to right, 128 passes) --
+[  0 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on________________________________________________________________________________________________________________________________
+[ 16 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on the ground, and a small bird fly. The bird looked happy and scared.________________________________________________________________________________________________________________
+[ 32 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on the ground, and a small bird fly. The bird looked happy and scared. Lily wanted to play with her friend. She needed to climb a while when she________________________________________________________________________________________________
+[ 64 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on the ground, and a small bird fly. The bird looked happy and scared. Lily wanted to play with her friend. She needed to climb a while when she put the bird inside.  Her mom was scared because Lily didn't mean and she wanted to pet it. She ran out of the bird and went back________________________________________________________________
+[ 96 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on the ground, and a small bird fly. The bird looked happy and scared. Lily wanted to play with her friend. She needed to climb a while when she put the bird inside.  Her mom was scared because Lily didn't mean and she wanted to pet it. She ran out of the bird and went back to another bird. When she sliding her ball, the bird flew down. Lily started to peek at the butterfly in the sky. But the bird was too________________________________
+[128 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on the ground, and a small bird fly. The bird looked happy and scared. Lily wanted to play with her friend. She needed to climb a while when she put the bird inside.  Her mom was scared because Lily didn't mean and she wanted to pet it. She ran out of the bird and went back to another bird. When she sliding her ball, the bird flew down. Lily started to peek at the butterfly in the sky. But the bird was too hard to gcastle. The skyter was safe to use a hug big blue, and it looked filled with warm wheels and yellow. Lily was so
+
+== Continuing a story, held-out window 1 ==
+-- Diffusion (most confident first, 64 passes) --
+[  0 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes________________________________________________________________________________________________________________________________
+[  8 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes___________________________________._____________.___._.___._____.____.______.___.____.__________._______.___.__._____.________.
+[ 16 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes________.__.____.____.__.__________._______._.___.___._.___._ and___.____._._.__.___.____.___._._.__._._.___.___.__._____._.______.
+[ 32 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes_._. She___.__._ and the_. said the__.__.  __. the__ and  _. said._._ to_._._ and_. She__._._._._ and_._._.__._._. She_._ and_._.__._._._._.  _._._._._._._.__._._._._._.__ and_.
+[ 48 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes upon. but. She   He mom.  _._ and the_. said the She_.   said.   He_. the They_ and   One. said. said. time to_._. wanted and said. She He_._._. said._ and said._._. He said._._. She_. saw and_. time. She_._._._. One.  _._. Lily._. said._._.  _._._._._. said. time' and said.
+[ 64 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes upon. but. She   He mom.   mom. said and the sad. said the She said.   said.   He excited. the They One and   One. said. said. time to time. time. wanted and said. She He said. said. happy. said. wanted and said. One. Lily. He said. put. water. She That. saw and said. time. She mom. smiled. said. wanted. One.   time. wanted. Lily. said. said.One. happy.  â. but. said. find. One. said. time' and said.
+
+-- GPT (left to right, 128 passes) --
+[  0 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes________________________________________________________________________________________________________________________________
+[ 16 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes things like. You have another surprise, or a nice picture, only like this________________________________________________________________________________________________________________
+[ 32 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes things like. You have another surprise, or a nice picture, only like this to show out a new toy. Doaise new things that day came -________________________________________________________________________________________________
+[ 64 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes things like. You have another surprise, or a nice picture, only like this to show out a new toy. Doaise new things that day came - the present had to be metful. He looked up at all for a safe exploreing but he thought it was amazing.  Jimmy ran and the dinosaur________________________________________________________________
+[ 96 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes things like. You have another surprise, or a nice picture, only like this to show out a new toy. Doaise new things that day came - the present had to be metful. He looked up at all for a safe exploreing but he thought it was amazing.  Jimmy ran and the dinosaur said "Goos don't have any berries. We can't answer them." So they arrived at the broken things and was relaxing on________________________________
+[128 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes things like. You have another surprise, or a nice picture, only like this to show out a new toy. Doaise new things that day came - the present had to be metful. He looked up at all for a safe exploreing but he thought it was amazing.  Jimmy ran and the dinosaur said "Goos don't have any berries. We can't answer them." So they arrived at the broken things and was relaxing on it.   X and his mom smiled at each other and said, "Thank you for being clever, friends." So one day, they went to the house
+
+== Filling a 32-token gap, held-out window 0 ==
+-- Diffusion (most confident first, 32 passes) --
+[  0 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on________________________________
+[  4 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on._________.______._____________.
+[  8 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on._._.__.__._.____._____________.
+[ 16 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on._._.__.__._._. She_._.__. She_._._._.
+[ 24 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on. said. said. She_. She said._._. She said._. She_. She_._._. said.
+[ 32 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on. said. said. She said. She said. said. said. She said. said. She said. She said. said. said. said.
+
+-- GPT (left to right, 32 passes) --
+[  0 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on________________________________
+[  4 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on the ground. It____________________________
+[  8 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on the ground. It was a big,________________________
+[ 16 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on the ground. It was a big, red ball! Lily was so happy that________________
+[ 24 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on the ground. It was a big, red ball! Lily was so happy that she had to go to the park.________
+[ 32 passes]  The next day, Lily rode her bike past the sunflower again. But this time, she saw a butterfly on the ground. It was a big, red ball! Lily was so happy that she had to go to the park.<|endoftext|>Once upon a time, there was
+
+== Filling a 32-token gap, held-out window 1 ==
+-- Diffusion (most confident first, 32 passes) --
+[  0 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes________________________________
+[  4 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes.___________.___________._._____
+[  8 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes.__.___.____._.____.____._._____
+[ 16 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes.__._._._.__._._. She_._. She_._._._._
+[ 24 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes. She_. said._. said. She said._._. She_._. She said. said._. said._
+[ 32 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes. She said. said. said. said. She said. said. said. She said. said. She said. said. said. said. said
+
+-- GPT (left to right, 32 passes) --
+[  0 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes________________________________
+[  4 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes, it's____________________________
+[  8 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes, it's important to be kind________________________
+[ 16 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes, it's important to be kind to the little girl and help others.________________
+[ 24 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes, it's important to be kind to the little girl and help others.<|endoftext|>Once upon a time, there was________
+[ 32 passes] . The little beetle was very grateful and thanked the big beetle.  The moral of the story is that sometimes, it's important to be kind to the little girl and help others.<|endoftext|>Once upon a time, there was a little girl named Lily. She loved
+
